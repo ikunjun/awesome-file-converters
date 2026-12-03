@@ -593,7 +593,7 @@ Adds a searchable OCR text layer to scanned PDFs while preserving the original p
 
 ### SlideFromPDF
 
-One PDF per job, up to 25 MB and 30 pages. WPS Cloud processes the upload. Full PPTX downloads are free during early access; the pricing page describes the planned paid download. Sample conversion retained a table and editable text, while the image-only page remained an image.
+One PDF per job, up to 25 MB and 30 pages. WPS Cloud processes the upload. The web preview is free. Downloading the full PPTX requires a one-time payment. Sample conversion retained a table and editable text, while the image-only page remained an image.
 
 - **Website:** [https://slidefrompdf.top/](https://slidefrompdf.top/)
 - **Format evidence:** [https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test](https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test)
