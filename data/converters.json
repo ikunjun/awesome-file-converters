@@ -466,7 +466,7 @@
       "open_source": "no",
       "batch": "no",
       "watermark": "no",
-      "notes": "One PDF per job, up to 25 MB and 30 pages. WPS Cloud processes the upload. The preview and PPTX download are free during early access. The pricing page lists the planned one-time price for when checkout opens. Sample conversion retained a table and editable text, while the image-only page remained an image.",
+      "notes": "One PDF per job, up to 25 MB and 30 pages. WPS Cloud processes the upload. Preview and text editing on up to three slides are free. The full PPTX costs USD 1.99 per converted file as a one-time payment. Sample conversion retained a table and editable text, while the image-only page remained an image.",
       "last_verified": "2026-12-03"
     }
   ]
